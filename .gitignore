@@ -1,0 +1,13 @@
+*.o
+*.obj
+*.exe
+*.out
+*.app
+build/
+.vscode/
+.vs/
+Debug/
+Release/
+x64/
+*.pdb
+*.ilk
